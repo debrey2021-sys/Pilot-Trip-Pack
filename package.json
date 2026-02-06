@@ -1,0 +1,19 @@
+{
+  "name": "pilot-trip-pack-briefing",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test",
+    "test:e2e": "playwright test",
+    "verify": "npm test && npm run build"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "playwright": "^1.58.2",
+    "vite": "^6.4.1"
+  }
+}
